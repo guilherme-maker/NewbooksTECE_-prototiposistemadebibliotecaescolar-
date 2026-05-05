@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New book TECE - Cadastro</title>
+    <link rel="stylesheet" href="inicial.css">
+    <link rel="icon" type="image/png" href="imagens/iconesuperio.png">
+</head>
+<body>
+    <div class="lado-direito">
+        <nav class="menu-superior">
+            <ul>
+                <li><a href="inicial.html"><img src="imagens/nulo.png" class="icone">Todos</a></li>
+                <li><a href="emprestado.html"><img src="imagens/nulo.png" class="icone">Emprestado</a></li>
+                <li><a href="disponivel.html"><img src="imagens/nulo.png" class="icone">Disponivel</a></li>
+                <li><a href="indisponivel.html"><img src="imagens/nulo.png" class="icone">Indisponível</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="container_form">
+        <h1>Formulário de Cadastro</h1>
+        <form id="formCadastro">
+            <div class="form_grupo">
+                <label>Nome</label>
+                <input type="text" class="form_input" placeholder="Nome completo">
+            </div>
+            <div class="form_grupo">
+                <label>Email</label>
+                <input type="email" class="form_input" placeholder="Email@email.com">
+            </div>
+            <div class="form_grupo">
+                <label>RM</label>
+                <input type="text" class="form_input" placeholder="Registro de Matrícula">
+            </div>
+            <div class="form_grupo">
+                <label>CPF</label>
+                <input type="text" class="form_input" placeholder="000.000.000-00" maxlength="14" id="cpf">
+            </div>
+            <div class="form_grupo">
+                <label>Data de Nascimento</label>
+                <input type="date" class="form_input">
+            </div>
+            <div class="form_grupo">
+                <label class="legenda">Sexo:</label>
+                <label class="radio_label">
+                    <input type="radio" name="sexo" class="form_new_input">
+                    <span class="radio_new_btn"></span>
+                    Masculino
+                </label>
+                <label class="radio_label">
+                    <input type="radio" name="sexo" class="form_new_input">
+                    <span class="radio_new_btn"></span>
+                    Feminino
+                </label>
+                <label class="radio_label">
+                    <input type="radio" name="sexo" class="form_new_input">
+                    <span class="radio_new_btn"></span>
+                    Outro
+                </label>
+            </div>
+            <div class="submit">
+                <button class="submit_btn" type="submit">Cadastrar</button>
+            </div>
+        </form>
+    </div>
+    <script>
+        // Máscara CPF
+        document.getElementById("cpf").addEventListener("input", function() {
+            let v = this.value.replace(/\D/g, "");
+            v = v.replace(/(\d{3})(\d)/, "$1.$2");
+            v = v.replace(/(\d{3})(\d)/, "$1.$2");
+            v = v.replace(/(\d{3})(\d{1,2})$/, "$1-$2");
+            this.value = v;
+        });
+
+        // Radio desmarcável
+        const radios = document.querySelectorAll('input[name="sexo"]');
+        radios.forEach(radio => {
+            radio.addEventListener("click", function() {
+                if (this.checked && this.dataset.checked === "true") {
+                    this.checked = false;
+                    this.dataset.checked = "false";
+                } else {
+                    radios.forEach(r => r.dataset.checked = "false");
+                    this.dataset.checked = "true";
+                }
+            });
+        });
+
+        // Submit
+        document.getElementById("formCadastro").addEventListener("submit", function(event) {
+            event.preventDefault();
+            const nome = document.querySelector('input[type="text"]').value;
+            const email = document.querySelector('input[type="email"]').value;
+            const data = document.querySelector('input[type="date"]').value;
+            const cpf = document.getElementById("cpf").value;
+            if (nome && email && data && cpf) {
+                alert("Seus dados foram enviados!");
+            } else {
+                alert("Preencha todos os campos!");
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New book TECE - Detalhes</title>
+    <link rel="stylesheet" href="inicial.css" />
+    <link rel="icon" type="image/png" href="imagens/iconesuperio.png">
+  </head>
+  <body>
+    <div class="tudo">
+      <nav class="menu-lateral">
+        <ul>
+          <div class="texto-logo">
+            <p class="texto-logo1">New books TECE</p>
+            <img class="img-logo" src="imagens/iconesuperio.png"/>
+          </div>
+          <li><a href="inicial.html"><br/><br/>Voltar<br/><br/></a></li>
+          <li><a href="Cadastro.html"><br/><br/>Cadastro<br/><br/></a></li>
+        </ul>
+      </nav>
+
+      <div class="lado-direito">
+        <nav class="menu-superior">
+          <ul>
+            <li><a href="inicial.html"><img src="imagens/nulo.png" class="icone"/>Todos</a></li>
+            <li><a href="emprestado.html"><img src="imagens/nulo.png" class="icone"/>Emprestado</a></li>
+            <li><a href="disponivel.html"><img src="imagens/nulo.png" class="icone"/>Disponivel</a></li>
+            <li><a href="indisponivel.html"><img src="imagens/nulo.png" class="icone"/>Indisponível</a></li>
+          </ul>
+        </nav>
+        <div class="detalhe-container">
+          <div class="detalhe-capa-wrapper">
+            <img id="detalhe-imagem" src="" alt="Capa do livro" class="detalhe-imagem">
+            <img id="detalhe-badge" src="" alt="status" class="badge-status-detalhe">
+          </div>
+          <div class="detalhe-info">
+            <h1 id="detalhe-nome"></h1>
+            <p><span class="label">Autor:</span> <span id="detalhe-autor"></span></p>
+            <p><span class="label">Editora:</span> <span id="detalhe-editora"></span></p>
+            <p><span class="label">Ano:</span> <span id="detalhe-data"></span></p>
+            <p><span class="label">Categoria:</span> <span id="detalhe-categoria"></span></p>
+            <p><span class="label">Status:</span> <span id="detalhe-status"></span></p>
+            <p><span class="label">Descrição:</span></p>
+            <p id="detalhe-descricao" class="detalhe-descricao"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="detalhes.js"></script>
+  </body>
+</html>

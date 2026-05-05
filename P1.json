@@ -1,0 +1,291 @@
+[{
+    "id": 1,
+    "imagem": "imagenslivros2/lord_jim_1_.webp",
+    "nome": "Lord jim",
+    "autor": "joseph conrad",
+    "editora": "nova cultural",
+    "data": 2003,
+    "status": "disponivel",
+    "categoria": "literatura",
+    "descricao": "Lord Jim é a história de um jovem marinheiro idealista que comete um ato de covardia durante um naufrágio e passa o resto da vida tentando redimir-se. Conrad explora temas de honra, culpa e identidade em uma narrativa envolvente ambientada nos mares do Oriente."
+},{
+    "id": 2,
+    "imagem": "imagenslivros2/Odisseia.webp",
+    "nome": "A Odisseia",
+    "autor": "Homero",
+    "editora": "Abril S.A cultural e industrial",
+    "data": 1979,
+    "status": "emprestado",
+    "categoria": "clássicos",
+    "descricao": "A Odisseia narra a longa e perigosa viagem de Ulisses de volta para casa após a Guerra de Troia. Ao longo de dez anos, o herói enfrenta monstros, feiticeiras e tempestades, enquanto sua fiel esposa Penélope aguarda seu retorno em Ítaca."
+},{
+    "id": 3,
+    "imagem": "imagenslivros2/dom quixote.webp",
+    "nome": "O engenhoso fidalgo",
+    "autor": "Don Quixote de la mancha",
+    "editora": "Edigraf",
+    "data": 1960,
+    "status": "disponivel",
+    "categoria": "literatura",
+    "descricao": "Um fidalgo espanhol obcecado por romances de cavalaria decide se tornar cavaleiro andante e sai pelo mundo em busca de aventuras ao lado de seu fiel escudeiro Sancho Pança. Uma das obras mais influentes da literatura ocidental."
+},{
+    "id": 4,
+    "imagem": "imagenslivros2/decamerao.webp",
+    "nome": "Decamerão",
+    "autor": "Boccaccio",
+    "editora": "Nova Cultural",
+    "data": 2003,
+    "status": "disponivel",
+    "categoria": "literatura",
+    "descricao": "Escrito no século XIV, o Decamerão reúne cem novelas narradas por dez jovens que se refugiam numa villa florentina para escapar da peste negra. As histórias alternam entre o amor, a esperteza, a fortuna e a crítica aos costumes da época."
+},{
+    "id": 5,
+    "imagem": "imagenslivros2/tom jones.webp",
+    "nome": "Tom jones",
+    "autor": "Henry Fielding",
+    "editora": "Nova Cultural",
+    "data": 2003,
+    "status": "emprestado",
+    "categoria": "literatura",
+    "descricao": "Tom Jones é um jovem de origem misteriosa criado por um bondoso fidalgo inglês. Ao ser expulso de casa, parte em uma série de aventuras cômicas e românticas pela Inglaterra do século XVIII, em busca de sua identidade e do amor de sua vida."
+},{
+    "id": 6,
+    "imagem": "imagenslivros2/irmaoskaramazovi.webp",
+    "nome": "Os irmãos Karamazovi",
+    "autor": "Fiodor M. Dostoievski",
+    "editora": "nova cultural",
+    "data": 1995,
+    "status": "disponivel",
+    "categoria": "literatura",
+    "descricao": "O último e mais ambicioso romance de Dostoievski narra o conflito entre os três irmãos Karamazov após o assassinato de seu pai. Uma obra profunda sobre fé, dúvida, livre-arbítrio e a natureza humana, considerada um dos maiores romances já escritos."
+},{
+    "id": 7,
+    "imagem": "imagenslivros2/barca de gleyre.webp",
+    "nome": "A barca de gleyre, 2° tomo",
+    "autor": "Monteiro Lobato",
+    "editora": "Brasiliense",
+    "data": 1959,
+    "status": "emprestado",
+    "categoria": "literatura-brasileira",
+    "descricao": "Segundo tomo da correspondência entre Monteiro Lobato e Godofredo Rangel, reunida entre 1903 e 1948. As cartas revelam o pensamento literário, as angústias e os projetos do maior escritor infantil brasileiro, sendo um documento valioso da história da literatura nacional."
+},{
+    "id": 8,
+    "imagem": "imagenslivros2/lady barbarina.webp",
+    "nome": "Lady Barberina - A Outra Volta do Parafuso",
+    "autor": "Henry James",
+    "editora": "Nova Cultural",
+    "data": 1972,
+    "status": "disponivel",
+    "categoria": "literatura",
+    "descricao": "Dois clássicos de Henry James reunidos em um volume. Lady Barberina explora o choque cultural entre aristocracia inglesa e burguesia americana, enquanto A Outra Volta do Parafuso é uma perturbadora história de terror psicológico sobre uma governanta e dois misteriosos fantasmas."
+},{
+    "id": 9,
+    "imagem": "imagenslivros2/manon lescaut.webp",
+    "nome": "Manon Lescaut",
+    "autor": "Abade Prévost",
+    "editora": "Círculo do livro",
+    "data": 1731,
+    "status": "disponivel",
+    "categoria": "clássicos",
+    "descricao": "Manon Lescaut narra a paixão avassaladora do jovem Cavaleiro Des Grieux pela bela e volúvel Manon. Por amor a ela, ele abandona família, carreira e honra, mergulhando em um ciclo de riqueza, pobreza e tragédia que o leva até os confins do mundo."
+},{
+    "id": 10,
+    "imagem": "imagenslivros2/o poder e a gloria.webp",
+    "nome": "O poder e a glória",
+    "autor": "Graham Greene",
+    "editora": "Record/Altaya",
+    "data": 1940,
+    "status": "emprestado",
+    "categoria": "literatura",
+    "descricao": "Em um México anticlerical dos anos 1930, um padre alcoólatra e pecador é o último representante da Igreja em sua região, perseguido implacavelmente por um tenente revolucionário. Greene explora com maestria os temas de graça, redenção e fé em meio à perseguição."
+},{
+    "id": 11,
+    "imagem": "imagenslivros2/os noivos.webp",
+    "nome": "Os Noivos",
+    "autor": "Alessandro Manzoni",
+    "editora": "Abril Cultural",
+    "data": 1827,
+    "status": "disponivel",
+    "categoria": "literatura",
+    "descricao": "Considerado o maior romance italiano, Os Noivos acompanha Renzo e Lucia, dois jovens camponeses que tentam se casar mas são impedidos por um nobre local. Ambientado na Lombardia do século XVII, é uma saga de amor, fé e resistência contra a opressão."
+},{
+    "id": 12,
+    "imagem": "imagenslivros2/os morros dos ventos.webp",
+    "nome": "O Morro dos Ventos Uivantes",
+    "autor": "Emily Brontë",
+    "editora": "Abril Cultural",
+    "data": 1847,
+    "status": "emprestado",
+    "categoria": "literatura",
+    "descricao": "Uma das histórias de amor mais intensas da literatura, ambientada nos sombrios páramos ingleses. Heathcliff, um órfão misterioso, e Catherine Earnshaw vivem uma paixão impossível e destruidora que transcende a própria morte e marca gerações."
+},{
+    "id": 13,
+    "imagem": "imagenslivros2/anna.webp",
+    "nome": "Ana Karenina",
+    "autor": "Tolstoi",
+    "editora": "nova cultural",
+    "data": null,
+    "status": "emprestado",
+    "categoria": "literatura",
+    "descricao": "Anna Karenina é uma nobre russa casada que se apaixona pelo sedutor Conde Vronsky, abandonando tudo por esse amor proibido. Tolstói constrói um retrato devastador da sociedade russa do século XIX e das consequências implacáveis da transgressão social."
+},{
+    "id": 14,
+    "imagem": "imagenslivros2/lusiadas.webp",
+    "nome": "Os Lusiadas",
+    "autor": "Camões",
+    "editora": "nova cultural",
+    "data": null,
+    "status": "disponivel",
+    "categoria": "literatura-portuguesa",
+    "descricao": "O épico maior da língua portuguesa narra a viagem de Vasco da Gama à Índia e celebra os feitos dos navegadores portugueses. Camões entrelaça história, mitologia e poesia em uma obra monumental que simboliza o auge do Renascimento lusitano."
+},{
+    "id": 15,
+    "imagem": "imagenslivros2/trabalhores do mar.webp",
+    "nome": "Os trabalhadores do mar",
+    "autor": "Victor Hugo",
+    "editora": "Nova cultural",
+    "data": null,
+    "status": "disponivel",
+    "categoria": "literatura",
+    "descricao": "Gilliatt é um pescador solitário e misterioso que aceita o desafio quase impossível de recuperar a máquina de um navio naufragado para conquistar o amor de Déruchette. Victor Hugo cria um épico do trabalho humano contra as forças brutais da natureza."
+},{
+    "id": 16,
+    "imagem": "imagenslivros2/ateneu.webp",
+    "nome": "O Ateneu",
+    "autor": "Raul Pompeia",
+    "editora": "Nova cultural",
+    "data": null,
+    "status": "emprestado",
+    "categoria": "literatura-brasileira",
+    "descricao": "Romance autobiográfico de Raul Pompeia que narra a experiência traumática de Sérgio em um internato carioca chamado Ateneu. Com escrita impressionista e carregada de simbolismo, a obra é uma crítica feroz à hipocrisia e à crueldade do ambiente escolar do século XIX."
+},{
+    "id": 17,
+    "imagem": "imagenslivros2/oamante.webp",
+    "nome": "O Amante",
+    "autor": "Marguerite Duras",
+    "editora": "Editora Record",
+    "data": 1984,
+    "status": "disponivel",
+    "categoria": "literatura-contemporanea",
+    "descricao": "Baseado em memórias da própria autora, O Amante narra a relação proibida entre uma jovem francesa de quinze anos e um rico chinês na Indochina colonial dos anos 1920. Uma obra poética e perturbadora sobre desejo, pobreza e a memória do amor perdido."
+},{
+    "id": 18,
+    "imagem": "imagenslivros2/jubiaba.webp",
+    "nome": "Jubiába",
+    "autor": "Jorge Amado",
+    "editora": "Livraria Martins",
+    "data": 1968,
+    "status": "emprestado",
+    "categoria": "literatura-brasileira",
+    "descricao": "Jubiabá conta a história de Antônio Balduíno, um menino negro criado nos morros da Bahia sob a influência do poderoso pai de santo Jubiabá. É um romance de formação que mistura luta social, capoeira, candomblé e amor, retratando a resistência do povo negro brasileiro."
+},{
+    "id": 19,
+    "imagem": "imagenslivros2/gabriela cravo e canela.webp",
+    "nome": "Gabriela, Cravo e Canela",
+    "autor": "Jorge Amado",
+    "editora": "Livraria Martins",
+    "data": 1968,
+    "status": "disponivel",
+    "categoria": "literatura-brasileira",
+    "descricao": "Ambientado na cidade baiana de Ilhéus nos anos 1920, o romance acompanha Gabriela, uma mestiça de pele cor de canela e cabelos cor de cravo, e sua relação com o comerciante árabe Nacib. Uma história sensual e vibrante sobre liberdade, modernidade e tradição."
+},{
+    "id": 20,
+    "imagem": "imagenslivros2/dom quixote.webp",
+    "nome": "Dom Quixote",
+    "autor": "Miguel de Cervantes",
+    "editora": null,
+    "data": 1968,
+    "status": "emprestado",
+    "categoria": "clássicos",
+    "descricao": "Considerado o primeiro romance moderno, Dom Quixote narra as aventuras de Alonso Quijano, um fidalgo que enlouquece de tanto ler livros de cavalaria e decide se tornar cavaleiro andante. Uma obra atemporal sobre ilusão, realidade e o poder dos sonhos."
+},{
+    "id": 21,
+    "imagem": "imagenslivros2/razao.webp",
+    "nome": "Razão e Sensibilidade",
+    "autor": "Jane Austen",
+    "editora": "Editora nova cultura",
+    "data": 2002,
+    "status": "emprestado",
+    "categoria": "literatura",
+    "descricao": "As irmãs Elinor e Marianne Dashwood personificam a razão e a sensibilidade ao enfrentarem decepcções amorosas na Inglaterra do século XIX. Jane Austen tece uma crítica elegante e irônica aos costumes sociais da época em uma das suas obras mais amadas."
+},{
+    "id": 22,
+    "imagem": "imagenslivros2/nana.webp",
+    "nome": "Naná",
+    "autor": "Émile Zola",
+    "editora": "Editora Nova Cultura",
+    "data": 2003,
+    "status": "disponivel",
+    "categoria": "literatura",
+    "descricao": "Naná é uma jovem atriz e cortesã parisiense que usa sua beleza e sedução para arruinar financeira e moralmente os homens que a cercam. Zola retrata com crueza o mundo do teatro, da prostituição e da decadência da burguesia francesa no Segundo Império."
+},{
+    "id": 23,
+    "imagem": "imagenslivros2/mulheres apaixonas.webp",
+    "nome": "Mulheres apaixonadas",
+    "autor": "D. H. Lawrence",
+    "editora": "Nova cultura",
+    "data": 2003,
+    "status": "emprestado",
+    "categoria": "literatura",
+    "descricao": "Continuação de O Arco-Íris, o romance acompanha as irmãs Ursula e Gudrun Brangwen e seus relacionamentos intensos com Rupert Birkin e Gerald Crich. Lawrence explora com profundidade o amor, o poder e a busca por uma conexão humana verdadeira."
+},{
+    "id": 24,
+    "imagem": "imagenslivros2/cem.webp",
+    "nome": "Cem anos de solidão",
+    "autor": "Gabriel García Márquez",
+    "editora": "Record",
+    "data": 1967,
+    "status": "emprestado",
+    "categoria": "literatura-contemporanea",
+    "descricao": "A saga da família Buendía ao longo de sete gerações na fictícia cidade de Macondo. Obra máxima do realismo mágico latino-americano, mistura história, fantasia e mito para retratar a solidão humana, os ciclos da história e o destino inevitável de um povo."
+},{
+    "id": 25,
+    "imagem": "imagenslivros2/falecido.webp",
+    "nome": "O Falecido Mattia Pascal - Seis Personagens à Procura de um Autor",
+    "autor": "Pirandello",
+    "editora": "Editora nova cultura",
+    "data": 2003,
+    "status": "disponivel",
+    "categoria": "literatura",
+    "descricao": "Dois clássicos do Nobel italiano reunidos em um volume. Em O Falecido Mattia Pascal, um homem aproveita a falsa notícia de sua morte para reconstruir sua identidade. Em Seis Personagens, personagens fictícios invadem um ensaio teatral exigindo que sua história seja contada."
+},{
+    "id": 26,
+    "imagem": "imagenslivros2/tesourocientifico.webp",
+    "nome": "Tesouro científico",
+    "autor": "Gilberto Galvão",
+    "editora": "Editora IRACEMA",
+    "data": null,
+    "status": "disponivel",
+    "categoria": "ciencia",
+    "descricao": "Uma obra de divulgação científica que apresenta de forma acessível os grandes temas e descobertas da ciência. Ideal para jovens leitores curiosos sobre o mundo natural, o livro aborda desde física e química até biologia e astronomia de maneira didática e envolvente."
+},{
+    "id": 27,
+    "imagem": "imagenslivros2/sertoes.webp",
+    "nome": "Os Sertões",
+    "autor": "Euclides da Cunha",
+    "editora": "Nova Cultura",
+    "data": 2002,
+    "status": "emprestado",
+    "categoria": "literatura-brasileira",
+    "descricao": "Considerado um dos maiores livros da literatura brasileira, Os Sertões narra a Guerra de Canudos e a destruição do arraial liderado por Antônio Conselheiro pelo exército republicano. Euclides da Cunha cria uma obra única que mistura jornalismo, ciência e literatura."
+},{
+    "id": 28,
+    "imagem": "imagenslivros2/tres mosqueteiros.webp",
+    "nome": "Os Três Mosqueteiros",
+    "autor": "Alexandre Dumas",
+    "editora": "Abril Cultural",
+    "data": 1971,
+    "status": "disponivel",
+    "categoria": "aventura",
+    "descricao": "O jovem d'Artagnan chega a Paris e logo se torna amigo dos três mosqueteiros Athos, Porthos e Aramis. Juntos, enfrentam intrigas palacianas, a vilã Milady e o poderoso Cardeal Richelieu em uma série de aventuras emocionantes na França do século XVII."
+},{
+    "id": 29,
+    "imagem": "imagenslivros2/grande hotel.webp",
+    "nome": "Grande Hotel",
+    "autor": "Vicki Baum",
+    "editora": "Circulo do Livro",
+    "data": 1976,
+    "status": "disponivel",
+    "categoria": "literatura",
+    "descricao": "Ambientado em um luxuoso hotel de Berlim nos anos 1920, o romance entrelaça as histórias de hóspedes de diferentes origens e destinos durante poucos dias. Uma bailarina famosa, um barão falido, um contador doente e um ladrão se cruzam em uma trama humana e emocionante."
+}]

@@ -1,0 +1,57 @@
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New book TECE</title>
+    <link rel="stylesheet" href="inicial.css" />
+    <link rel="icon" type="image/png" href="imagens/iconesuperio.png">
+  </head>
+  <body>
+    <div class="tudo">
+      <nav class="menu-lateral">
+        <ul>
+          <div class="texto-logo">
+            <p class="texto-logo1">New books TECE</p>
+            <img class="img-logo" src="imagens/iconesuperio.png"/>
+          </div>
+          <li><a href="Cadastro.html"><br/><br/>Cadastro<br/><br/></a></li>
+          <li><a onclick="ordenar('padrao')" style="cursor:pointer"><br/><br/>Padrão<br/><br/></a></li>
+          <li><a onclick="ordenar('asc')" style="cursor:pointer"><br/><br/>Mais antigo --&gt; Mais novo<br/><br/></a></li>
+          <li><a onclick="ordenar('desc')" style="cursor:pointer"><br/><br/>Mais novo --&gt; Mais antigo<br/><br/></a></li>
+          <li><a onclick="abrirFiltro()" style="cursor:pointer"><br/><br/>Filtro de Categoria<br/><br/></a></li>
+        </ul>
+      </nav>
+
+      <div class="overlay-filtro" id="overlay-filtro" onclick="fecharFiltro()"></div>
+
+      <div class="painel-categorias" id="painel-categorias">
+        <h3>Categorias</h3>
+        <ul id="lista-categorias"></ul>
+      </div>
+
+      <div class="lado-direito">
+        <nav class="menu-superior">
+          <ul>
+            <li><a href="inicial.html"><img src="imagens/azul.png" class="icone"/>Todos</a></li>
+            <li><a href="emprestado.html"><img src="imagens/nulo.png" class="icone"/>Emprestado</a></li>
+            <li><a href="disponivel.html"><img src="imagens/nulo.png" class="icone"/>Disponivel</a></li>
+            <li><a href="indisponivel.html"><img src="imagens/nulo.png" class="icone"/>Indisponível</a></li>
+          </ul>
+        </nav>
+        <div class="area-conteudo">
+          <div class="estantes">
+            <section class="estante">
+              <h2>Prateleira 1</h2>
+              <ul id="lista-livros-1" class="lista-livros"></ul>
+            </section>
+            <section class="estante">
+              <h2>Prateleira 4</h2>
+              <ul id="lista-livros-2" class="lista-livros"></ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="nucleo.js"></script>
+  </body>
+</html>
